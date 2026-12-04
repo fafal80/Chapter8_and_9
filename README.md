@@ -102,40 +102,35 @@ The database design includes the following tables:
 
 ---
 
+
 ## Chapter 9 - Functions
 
 ## Query 1A
 
-Generate a new lowercase user ID for every customer by combining the first two letters of their first name, an underscore, the first five letters of their last name, and their customer ID.
+Generate a new lowercase user ID for every customer using CONCAT(), LEFT(), and LOWER().
 
-![Query 1A](Assets/Chapter9_Query1A.png)
+![Query 1A](Assets/Query1a-Chp9-img.png)
 
 ## Query 1B
 
-Generate a new company email address for every customer using the previous query as an inline view and adding the @sakila.org domain to each user ID.
+Generate a new company email address for every customer using an inline view and the @sakila.org domain.
 
-![Query 1B](Assets/Chapter9_Query1B.png)
+![Query 1B](Assets/Query1b-Chp9-img.png)
 
 ## Query 2
 
-Display rental information using QUARTER(), WEEK(), and TIME_FORMAT() to extract and format rental dates and times. Sort the results by rental date.
+Display rental information using QUARTER(), WEEK(), and TIME_FORMAT(), sorted by rental date.
 
-![Query 2](Assets/Chapter9_Query2.png)
+![Query 2](Assets/Query2-Chp9-img.png)
 
 ## Query 3A
 
-Retrieve outstanding rentals by joining the rental, inventory, and film tables. Calculate the rental due date using DATE_ADD() and determine the day of the week using DAYOFWEEK().
+Retrieve outstanding rentals and calculate their due dates and corresponding days of the week using DATE_ADD() and DAYOFWEEK().
 
-![Query 3A](Assets/Chapter9_Query3A.png)
+![Query 3A](Assets/Query3a-Chp9-img.png)
 
 ## Query 3B
 
-Use the previous query as an inline view and apply a CASE statement to calculate new rental due dates based on weekend closures.
+Use an inline view and a CASE statement to adjust rental due dates that fall on a Saturday or Sunday.
 
-- Saturday: Add two days.
-- Sunday: Add one day.
-- Otherwise: Keep the original due date.
-
-Filter the results to display weekend due dates and sort by rental ID.
-
-![Query 3B](Assets/Chapter9_Query3B.png)
+![Query 3B](Assets/Query3b-Chp9-img.png)
