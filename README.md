@@ -81,25 +81,6 @@ GitHub: [@Miz-Bl](https://github.com/fafal80/Chapter8_and_9/blob/main/README.md)
 
 ---
 
-## Chapter 8 - Database Design
-
-Designing a relational database based on a retail transaction receipt using appropriate data types, primary keys, constraints, and default values.
-
-The database design includes the following tables:
-
-- Country
-- Store
-- Employee
-- Category
-- Gender
-- Color
-- Size
-- Item
-- Customer
-- Transaction
-- Transaction Item
-
----
 
 
 ## Chapter 9 - Functions
