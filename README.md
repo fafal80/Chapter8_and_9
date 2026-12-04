@@ -100,12 +100,6 @@ The database design includes the following tables:
 - Transaction
 - Transaction Item
 
-![Database Design 1](Assets/Chapter8_DatabaseDesign1.png)
-
-![Database Design 2](Assets/Chapter8_DatabaseDesign2.png)
-
-![Database Design 3](Assets/Chapter8_DatabaseDesign3.png)
-
 ---
 
 ## Chapter 9 - Functions
