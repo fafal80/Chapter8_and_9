@@ -32,7 +32,7 @@ Screenshots of database designs, MySQL Workbench queries, and results are includ
 
 
 GitHub: [@nakediKhumo03](https://github.com/nakediKhumo03)  
-GitHub: [@Miz-Bl](https://github.com/Miz-Bl)
+GitHub: [@Miz-Bl](https://github.com/fafal80/Chapter8_and_9/blob/main/README.md)
 
 ## New Concepts Used
 
