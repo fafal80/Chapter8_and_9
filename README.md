@@ -5,8 +5,6 @@
 - [Summary](#summary)
 - [Collaborator](#collaborator)
 - [New Concepts Used](#new-concepts-used)
-- [Chapter 8 - Database Design](#chapter-8---database-design)
-- [Chapter 9 - Functions](#chapter-9---functions)
 - [Query 1A](#query-1a)
 - [Query 1B](#query-1b)
 - [Query 2](#query-2)
