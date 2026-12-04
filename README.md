@@ -27,8 +27,9 @@ Screenshots of database designs, MySQL Workbench queries, and results are includ
 
 ## Collaborator
 
+**Faith C**
 **Khumo Nakedi**  
-**Michael Szigethy**
+
 
 GitHub: [@nakediKhumo03](https://github.com/nakediKhumo03)  
 GitHub: [@Miz-Bl](https://github.com/Miz-Bl)
