@@ -89,28 +89,28 @@ GitHub: [@Miz-Bl](https://github.com/fafal80/Chapter8_and_9/blob/main/README.md)
 
 Generate a new lowercase user ID for every customer using CONCAT(), LEFT(), and LOWER().
 
-![Query 1A](Assets/Query1a-Chp9-img.png)
+![Query 1A](assets/Query1a-Chp9-img.png)
 
 ## Query 1B
 
 Generate a new company email address for every customer using an inline view and the @sakila.org domain.
 
-![Query 1B](Assets/Query1b-Chp9-img.png)
+![Query 1B](assets/Query1b-Chp9-img.png)
 
 ## Query 2
 
 Display rental information using QUARTER(), WEEK(), and TIME_FORMAT(), sorted by rental date.
 
-![Query 2](Assets/Query2-Chp9-img.png)
+![Query 2](assets/Query2-Chp9-img.png)
 
 ## Query 3A
 
 Retrieve outstanding rentals and calculate their due dates and corresponding days of the week using DATE_ADD() and DAYOFWEEK().
 
-![Query 3A](Assets/Query3a-Chp9-img.png)
+![Query 3A](assets/Query3a-Chp9-img.png)
 
 ## Query 3B
 
 Use an inline view and a CASE statement to adjust rental due dates that fall on a Saturday or Sunday.
 
-![Query 3B](Assets/Query3b-Chp9-img.png)
+![Query 3B](assets/Query3b-Chp9-img.png)
