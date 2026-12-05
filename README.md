@@ -23,9 +23,11 @@ Chapter 9 uses the Sakila database to demonstrate how SQL functions can manipula
 
 Screenshots of database designs, MySQL Workbench queries, and results are included to document each exercise.
 
+
+
 ## Collaborator
 
-**Faith C**
+**Faith Coufal**
 **Khumo Nakedi**  
 
 
